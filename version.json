@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
-  "url": "https://github.com/ArukaStudios/arukastudio-updates/releases/download/v1.3/ArukaStudio-Update.exe",
-  "notes": "Neu: Heller Modus (Knopf oben rechts). Fenster startet zuverlässiger, ohne Edge-Willkommensseite."
+  "version": "1.4",
+  "url": "https://github.com/ArukaStudios/arukastudio-updates/releases/download/v1.4/ArukaStudio-Update.exe",
+  "notes": "Browser-Erweiterungen (z. B. Video Downloader) öffnen keine Seiten mehr im ArukaStudio-Fenster."
 }
