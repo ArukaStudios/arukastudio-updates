@@ -2,4 +2,8 @@
   "version": "1.1",
   "url": "https://github.com/ArukaStudios/arukastudio-updates/releases/download/v1.1/ArukaStudio-Update.exe",
   "notes": "Sprache: neuer Knopf \"Sprache ändern\" oben rechts, DE/EN statt Flaggen."
+}{
+  "version": "1.2",
+  "url": "https://github.com/ArukaStudios/arukastudio-updates/releases/download/v1.2/ArukaStudio-Update.exe",
+  "notes": "Neu: Heller Modus (Knopf oben rechts). Beim ersten Start öffnet sich keine Edge-Willkommensseite mehr."
 }
